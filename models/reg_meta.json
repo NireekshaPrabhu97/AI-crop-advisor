@@ -1,0 +1,4 @@
+{
+  "target_transform": "log1p",
+  "target_column": "Yield"
+}

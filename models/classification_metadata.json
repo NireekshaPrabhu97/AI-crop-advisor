@@ -1,0 +1,14 @@
+{
+  "best_model": "LightGBM",
+  "best_accuracy": 0.9999570741758241,
+  "training_date": "2025-11-29T13:17:34.637851",
+  "n_classes": 7,
+  "n_features": 12,
+  "training_samples": 360724,
+  "test_samples": 652288,
+  "models_saved": [
+    "lightgbm_class.pkl",
+    "extratrees_class.pkl",
+    "catboost_class.pkl"
+  ]
+}

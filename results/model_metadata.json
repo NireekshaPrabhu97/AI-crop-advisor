@@ -1,0 +1,60 @@
+{
+    "best_model_name": "LightGBM",
+    "best_model_path": "models\\lightgbm_classifier.pkl",
+    "features": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Moisture",
+        "Temperature",
+        "Humidity",
+        "Temp_x_Hum",
+        "Soil_Fertility_Index",
+        "SoilType_Code",
+        "State_Code",
+        "Agro_Label_Code"
+    ],
+    "numeric_features": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Moisture",
+        "Temperature",
+        "Humidity",
+        "Temp_x_Hum",
+        "Soil_Fertility_Index"
+    ],
+    "categorical_features": [
+        "SoilType_Code",
+        "State_Code",
+        "Agro_Label_Code"
+    ],
+    "label_encoders": {
+        "crop": "models\\le_crop.pkl",
+        "soil": "models\\le_soil.pkl",
+        "state": "models\\le_state.pkl",
+        "agro": "models\\le_agro.pkl"
+    },
+    "scaler_path": "models\\scaler_num.pkl",
+    "kmeans_path": "models\\kmeans_agrozone.pkl",
+    "evaluation_metrics": {
+        "ExtraTrees": {
+            "Accuracy": 0.87988,
+            "F1-Score (Weighted)": 0.8845812571036958,
+            "Precision (Weighted)": 0.8979480128500805,
+            "Recall (Weighted)": 0.87988
+        },
+        "LightGBM": {
+            "Accuracy": 0.92271,
+            "F1-Score (Weighted)": 0.925014603073604,
+            "Precision (Weighted)": 0.9321219394504591,
+            "Recall (Weighted)": 0.92271
+        },
+        "CatBoost": {
+            "Accuracy": 0.38738,
+            "F1-Score (Weighted)": 0.4037532123961357,
+            "Precision (Weighted)": 0.5359175635116744,
+            "Recall (Weighted)": 0.38738
+        }
+    }
+}

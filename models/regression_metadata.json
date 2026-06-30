@@ -1,0 +1,41 @@
+{
+  "model_type": "LGBMRegressor",
+  "best_params": {
+    "num_leaves": 137,
+    "learning_rate": 0.19886718695218797,
+    "feature_fraction": 0.6388307258413393,
+    "bagging_fraction": 0.7842326893735657,
+    "bagging_freq": 3,
+    "max_depth": 18,
+    "min_data_in_leaf": 24,
+    "lambda_l1": 1.2449278413219065e-07,
+    "lambda_l2": 3.930884460610679e-06,
+    "min_gain_to_split": 0.08156335541389126
+  },
+  "target_column": "Yield",
+  "target_transform": "log1p",
+  "features": [
+    "Nitrogen",
+    "Phosphorus",
+    "Potassium",
+    "Moisture",
+    "Temperature",
+    "Humidity",
+    "Temp_norm",
+    "Temp_x_Hum",
+    "Soil_Fertility_Index",
+    "Moisture_x_N",
+    "SoilFertility_x_Phosphorus",
+    "SoilType_Code",
+    "State_Code",
+    "Agro_Label_Code"
+  ],
+  "n_features": 14,
+  "training_date": "2025-11-29T13:50:01.325652",
+  "performance": {
+    "r2": 0.5944099769452073,
+    "rmse": 16.262816772452847,
+    "mae": 2.4597189883998234,
+    "mape": 3853324989.447407
+  }
+}

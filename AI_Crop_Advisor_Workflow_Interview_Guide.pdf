@@ -1,0 +1,241 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+4 0 obj
+<< /Length 4354 >>
+stream
+BT /F2 22 Tf 54.00 806.00 Td (AI Crop Advisor) Tj ET
+BT /F2 14 Tf 54.00 778.00 Td (Workflow, Technical Terms, and Interview Questions) Tj ET
+BT /F1 9 Tf 54.00 758.00 Td (Generated: 19 May 2026) Tj ET
+54.00 744.00 m 558.00 744.00 l S
+BT /F2 15 Tf 54.00 720.00 Td (1. Project Overview) Tj ET
+BT /F1 10 Tf 54.00 695.00 Td (AI Crop Advisor is a Streamlit based machine learning application. It takes soil, climate, and location) Tj ET
+BT /F1 10 Tf 54.00 682.00 Td (inputs and returns a recommended crop, predicted yield, agro-climatic zone, explainability output, what-) Tj ET
+BT /F1 10 Tf 54.00 669.00 Td (if analysis, and practical recommendations.) Tj ET
+BT /F1 10 Tf 66.00 648.00 Td (- Main app file: app.py) Tj ET
+BT /F1 10 Tf 66.00 633.00 Td (- Training notebook: crop_yield_recommendation.ipynb) Tj ET
+BT /F1 10 Tf 66.00 618.00 Td (- Saved models: models/) Tj ET
+BT /F1 10 Tf 66.00 603.00 Td (- Result charts and SHAP reports: results/) Tj ET
+BT /F1 10 Tf 66.00 588.00 Td (- Prediction history: data_logs/ and prediction_logs/) Tj ET
+BT /F2 15 Tf 54.00 573.00 Td (2. End-to-End Workflow) Tj ET
+BT /F1 10 Tf 66.00 548.00 Td (1. User enters inputs: Nitrogen, Phosphorus, Potassium, Moisture, Temperature, Humidity, Soil Type,) Tj ET
+BT /F1 10 Tf 66.00 535.00 Td (and State.) Tj ET
+BT /F1 10 Tf 66.00 520.00 Td (2. The app normalizes and engineers features such as Temp_norm, Temp_x_Hum, Soil_Fertility_Index, and) Tj ET
+BT /F1 10 Tf 66.00 507.00 Td (Moisture_x_N.) Tj ET
+BT /F1 10 Tf 66.00 492.00 Td (3. KMeans predicts the agro-zone from soil and climate variables.) Tj ET
+BT /F1 10 Tf 66.00 477.00 Td (4. Label encoders convert text values such as crop, soil, state, and agro-zone into numeric codes.) Tj ET
+BT /F1 10 Tf 66.00 462.00 Td (5. The classification preprocessing pipeline prepares the crop recommendation input.) Tj ET
+BT /F1 10 Tf 66.00 447.00 Td (6. LightGBM, ExtraTrees, or CatBoost predicts the most suitable crop and confidence score.) Tj ET
+BT /F1 10 Tf 66.00 432.00 Td (7. The regression feature set is prepared in the same order used during training.) Tj ET
+BT /F1 10 Tf 66.00 417.00 Td (8. The LightGBM regressor predicts expected yield.) Tj ET
+BT /F1 10 Tf 66.00 402.00 Td (9. SHAP explains which features pushed the yield prediction up or down.) Tj ET
+BT /F1 10 Tf 66.00 387.00 Td (10. Counterfactual analysis changes controllable features to estimate possible yield improvement.) Tj ET
+BT /F1 10 Tf 66.00 372.00 Td (11. The dashboard shows charts, recommendations, downloadable reports, and optional prediction history) Tj ET
+BT /F1 10 Tf 66.00 359.00 Td (logging.) Tj ET
+BT /F2 15 Tf 54.00 344.00 Td (3. Simple Workflow Diagram) Tj ET
+BT /F1 10 Tf 54.00 319.00 Td (Input Data -> Feature Engineering -> Agro-Zone Clustering -> Encoding and Preprocessing -> Crop) Tj ET
+BT /F1 10 Tf 54.00 306.00 Td (Classification -> Yield Regression -> SHAP Explainability -> Counterfactual Analysis -> Recommendations) Tj ET
+BT /F1 10 Tf 54.00 293.00 Td (and Report) Tj ET
+BT /F2 15 Tf 54.00 272.00 Td (4. Models Used) Tj ET
+BT /F1 10 Tf 66.00 247.00 Td (- LightGBM Classifier: best crop classification model saved as lightgbm_class.pkl.) Tj ET
+BT /F1 10 Tf 66.00 232.00 Td (- ExtraTrees Classifier: alternate crop classification model saved as extratrees_class.pkl.) Tj ET
+BT /F1 10 Tf 66.00 217.00 Td (- CatBoost Classifier: alternate crop classification model saved as catboost_class.pkl.) Tj ET
+BT /F1 10 Tf 66.00 202.00 Td (- LightGBM Regressor: yield prediction model saved as lightgbm_regressor_optuna.pkl.) Tj ET
+BT /F1 10 Tf 66.00 187.00 Td (- KMeans: clustering model used to assign agro-climatic zones.) Tj ET
+BT /F2 15 Tf 54.00 172.00 Td (5. Important Project Metrics) Tj ET
+BT /F1 10 Tf 66.00 147.00 Td (- Classification metadata reports 7 crop classes, 12 classification features, 360724 training samples,) Tj ET
+BT /F1 10 Tf 66.00 134.00 Td (and 652288 test samples.) Tj ET
+BT /F1 10 Tf 66.00 119.00 Td (- Classification metadata identifies LightGBM as the best model with accuracy about 0.99996 in the) Tj ET
+BT /F1 10 Tf 66.00 106.00 Td (saved metadata.) Tj ET
+BT /F1 10 Tf 66.00 91.00 Td (- The older comparison CSV shows LightGBM accuracy 0.92271, ExtraTrees accuracy 0.87988, and CatBoost) Tj ET
+BT /F1 10 Tf 66.00 78.00 Td (accuracy 0.38738.) Tj ET
+54.00 44.00 m 558.00 44.00 l S
+BT /F1 8 Tf 510.00 28.00 Td (Page 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Length 5730 >>
+stream
+BT /F2 10 Tf 54.00 812.00 Td (AI Crop Advisor - Workflow Guide) Tj ET
+54.00 800.00 m 558.00 800.00 l S
+BT /F1 10 Tf 66.00 780.00 Td (- Regression metadata reports 14 regression features and a LightGBM regressor trained with Optuna) Tj ET
+BT /F1 10 Tf 66.00 767.00 Td (tuning.) Tj ET
+BT /F1 10 Tf 66.00 752.00 Td (- Regression performance: R2 about 0.5944, RMSE about 16.26, and MAE about 2.46.) Tj ET
+BT /F2 15 Tf 54.00 737.00 Td (6. Technical Words Explained) Tj ET
+BT /F1 9 Tf 54.00 712.00 Td (Streamlit: A Python framework for building interactive web dashboards quickly.) Tj ET
+BT /F1 9 Tf 54.00 698.00 Td (Machine Learning: A method where a computer learns patterns from data and uses them for prediction.) Tj ET
+BT /F1 9 Tf 54.00 684.00 Td (Dataset: A structured collection of records used for training or testing a model.) Tj ET
+BT /F1 9 Tf 54.00 670.00 Td (Feature: An input variable used by a model, such as Nitrogen or Temperature.) Tj ET
+BT /F1 9 Tf 54.00 656.00 Td (Target: The value the model tries to predict, such as crop name or yield.) Tj ET
+BT /F1 9 Tf 54.00 642.00 Td (Classification: A prediction task where the output is a category, such as Rice or Wheat.) Tj ET
+BT /F1 9 Tf 54.00 628.00 Td (Regression: A prediction task where the output is a number, such as expected yield.) Tj ET
+BT /F1 9 Tf 54.00 614.00 Td (LightGBM: A fast gradient boosting algorithm that builds many decision trees for prediction.) Tj ET
+BT /F1 9 Tf 54.00 600.00 Td (ExtraTrees: An ensemble model that builds many randomized decision trees and combines their results.) Tj ET
+BT /F1 9 Tf 54.00 586.00 Td (CatBoost: A boosting algorithm that handles categorical data well and is often strong on tabular datasets.) Tj ET
+BT /F1 9 Tf 54.00 572.00 Td (KMeans: An unsupervised clustering algorithm that groups similar records into clusters.) Tj ET
+BT /F1 9 Tf 54.00 558.00 Td (Agro-Zone: An agricultural region group based on soil and climate characteristics.) Tj ET
+BT /F1 9 Tf 54.00 544.00 Td (Label Encoding: Converting text categories into numeric labels so a model can use them.) Tj ET
+BT /F1 9 Tf 54.00 530.00 Td (Preprocessing: Cleaning, transforming, scaling, or arranging data before model prediction.) Tj ET
+BT /F1 9 Tf 54.00 516.00 Td (Feature Engineering: Creating useful new inputs from existing inputs to improve model performance.) Tj ET
+BT /F1 9 Tf 54.00 502.00 Td (Normalization: Scaling numeric values into a consistent range.) Tj ET
+BT /F1 9 Tf 54.00 488.00 Td (Data Leakage: Accidentally using information during training or prediction that would not be available in real use.) Tj ET
+BT /F1 9 Tf 54.00 474.00 Td (Confidence Score: The model's estimated probability for the selected class.) Tj ET
+BT /F1 9 Tf 54.00 460.00 Td (Predict Proba: A method that returns probabilities for each possible class.) Tj ET
+BT /F1 9 Tf 54.00 446.00 Td (SHAP: An explainability method that estimates how much each feature contributes to a prediction.) Tj ET
+BT /F1 9 Tf 54.00 432.00 Td (Counterfactual Analysis: A what-if method that changes inputs to see how the prediction would change.) Tj ET
+BT /F1 9 Tf 54.00 418.00 Td (Optuna: A hyperparameter tuning library that searches for better model settings.) Tj ET
+BT /F1 9 Tf 54.00 404.00 Td (Hyperparameters: Settings chosen before training, such as learning rate or max depth.) Tj ET
+BT /F1 9 Tf 54.00 390.00 Td (R2 Score: A regression metric showing how much target variation the model explains.) Tj ET
+BT /F1 9 Tf 54.00 376.00 Td (RMSE: Root Mean Squared Error; penalizes large prediction errors strongly.) Tj ET
+BT /F1 9 Tf 54.00 362.00 Td (MAE: Mean Absolute Error; average absolute difference between predicted and actual values.) Tj ET
+BT /F1 9 Tf 54.00 348.00 Td (MAPE: Mean Absolute Percentage Error; error as a percentage, but unstable when actual values are near zero.) Tj ET
+BT /F1 9 Tf 54.00 334.00 Td (Pickle/PKL: A Python file format used here to save trained models and encoders.) Tj ET
+BT /F1 9 Tf 54.00 320.00 Td (Joblib: A Python library commonly used to load and save machine learning models.) Tj ET
+BT /F1 9 Tf 54.00 306.00 Td (Plotly: A visualization library used for interactive charts.) Tj ET
+BT /F1 9 Tf 54.00 292.00 Td (Cache Resource: Streamlit caching that avoids reloading heavy objects like models on every interaction.) Tj ET
+BT /F2 15 Tf 54.00 278.00 Td (7. Feature Meanings) Tj ET
+BT /F1 9 Tf 54.00 253.00 Td (Nitrogen: Nutrient needed for leaf and stem growth.) Tj ET
+BT /F1 9 Tf 54.00 239.00 Td (Phosphorus: Nutrient important for root development and energy transfer.) Tj ET
+BT /F1 9 Tf 54.00 225.00 Td (Potassium: Nutrient that supports water regulation, disease resistance, and crop quality.) Tj ET
+BT /F1 9 Tf 54.00 211.00 Td (Moisture: Amount of water present in soil.) Tj ET
+BT /F1 9 Tf 54.00 197.00 Td (Temperature: Environmental heat level affecting crop growth.) Tj ET
+BT /F1 9 Tf 54.00 183.00 Td (Humidity: Amount of water vapor in the air.) Tj ET
+BT /F1 9 Tf 54.00 169.00 Td (Temp_norm: Temperature converted into a normalized scale.) Tj ET
+BT /F1 9 Tf 54.00 155.00 Td (Temp_x_Hum: Interaction feature combining temperature and humidity.) Tj ET
+BT /F1 9 Tf 54.00 141.00 Td (Soil_Fertility_Index: Engineered score representing nutrient richness.) Tj ET
+BT /F1 9 Tf 54.00 127.00 Td (Moisture_x_N: Interaction feature combining soil moisture and nitrogen.) Tj ET
+BT /F1 9 Tf 54.00 113.00 Td (SoilFertility_x_Phosphorus: Interaction feature combining fertility score and phosphorus.) Tj ET
+BT /F1 9 Tf 54.00 99.00 Td (SoilType_Code: Numeric form of the selected soil type.) Tj ET
+BT /F1 9 Tf 54.00 85.00 Td (State_Code: Numeric form of the selected state or region.) Tj ET
+54.00 44.00 m 558.00 44.00 l S
+BT /F1 8 Tf 510.00 28.00 Td (Page 2) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Length 4879 >>
+stream
+BT /F2 10 Tf 54.00 812.00 Td (AI Crop Advisor - Workflow Guide) Tj ET
+54.00 800.00 m 558.00 800.00 l S
+BT /F1 9 Tf 54.00 780.00 Td (Agro_Label_Code: Numeric form of the predicted agro-zone label.) Tj ET
+BT /F2 15 Tf 54.00 766.00 Td (8. Interview Questions and Answers) Tj ET
+BT /F2 9 Tf 54.00 741.00 Td (Q1. What problem does this project solve?) Tj ET
+BT /F1 9 Tf 66.00 728.00 Td (Answer: It recommends a suitable crop and predicts expected yield using soil, climate, and location inputs.) Tj ET
+BT /F2 9 Tf 54.00 711.00 Td (Q2. Why are there both classification and regression models?) Tj ET
+BT /F1 9 Tf 66.00 698.00 Td (Answer: Crop recommendation is a classification task because the output is a crop category. Yield prediction is) Tj ET
+BT /F1 9 Tf 66.00 686.00 Td (regression because the output is numeric.) Tj ET
+BT /F2 9 Tf 54.00 669.00 Td (Q3. Why is feature engineering used?) Tj ET
+BT /F1 9 Tf 66.00 656.00 Td (Answer: It creates stronger input signals, such as nutrient interactions and soil fertility indicators, that help) Tj ET
+BT /F1 9 Tf 66.00 644.00 Td (models learn better patterns.) Tj ET
+BT /F2 9 Tf 54.00 627.00 Td (Q4. Why is KMeans used?) Tj ET
+BT /F1 9 Tf 66.00 614.00 Td (Answer: It groups similar soil-climate conditions into agro-zones, which become useful context for crop and yield) Tj ET
+BT /F1 9 Tf 66.00 602.00 Td (prediction.) Tj ET
+BT /F2 9 Tf 54.00 585.00 Td (Q5. Why are label encoders needed?) Tj ET
+BT /F1 9 Tf 66.00 572.00 Td (Answer: Models require numeric inputs, so text categories such as soil type and state are converted into numbers.) Tj ET
+BT /F2 9 Tf 54.00 555.00 Td (Q6. Why is the same training feature order important during prediction?) Tj ET
+BT /F1 9 Tf 66.00 542.00 Td (Answer: Most ML models expect columns in the same order used during training. A wrong order can produce wrong) Tj ET
+BT /F1 9 Tf 66.00 530.00 Td (predictions.) Tj ET
+BT /F2 9 Tf 54.00 513.00 Td (Q7. What is SHAP used for?) Tj ET
+BT /F1 9 Tf 66.00 500.00 Td (Answer: SHAP explains how each feature influenced the predicted yield, making the model more transparent.) Tj ET
+BT /F2 9 Tf 54.00 483.00 Td (Q8. What is counterfactual analysis?) Tj ET
+BT /F1 9 Tf 66.00 470.00 Td (Answer: It answers what-if questions, such as how yield may change if moisture or nitrogen increases.) Tj ET
+BT /F2 9 Tf 54.00 453.00 Td (Q9. Which models are used for crop prediction?) Tj ET
+BT /F1 9 Tf 66.00 440.00 Td (Answer: LightGBM, ExtraTrees, and CatBoost classifiers.) Tj ET
+BT /F2 9 Tf 54.00 423.00 Td (Q10. Which model predicts yield?) Tj ET
+BT /F1 9 Tf 66.00 410.00 Td (Answer: A LightGBM regressor tuned with Optuna.) Tj ET
+BT /F2 9 Tf 54.00 393.00 Td (Q11. What is model confidence?) Tj ET
+BT /F1 9 Tf 66.00 380.00 Td (Answer: It is the probability assigned by the classifier to the recommended crop.) Tj ET
+BT /F2 9 Tf 54.00 363.00 Td (Q12. What is overfitting?) Tj ET
+BT /F1 9 Tf 66.00 350.00 Td (Answer: Overfitting happens when a model memorizes training data and performs poorly on new data.) Tj ET
+BT /F2 9 Tf 54.00 333.00 Td (Q13. How can overfitting be reduced?) Tj ET
+BT /F1 9 Tf 66.00 320.00 Td (Answer: Use train-test splitting, cross-validation, regularization, simpler models, and careful feature) Tj ET
+BT /F1 9 Tf 66.00 308.00 Td (selection.) Tj ET
+BT /F2 9 Tf 54.00 291.00 Td (Q14. What is data leakage?) Tj ET
+BT /F1 9 Tf 66.00 278.00 Td (Answer: It occurs when training uses future or unavailable information, causing unrealistically high performance.) Tj ET
+BT /F2 9 Tf 54.00 261.00 Td (Q15. What are R2, RMSE, and MAE?) Tj ET
+BT /F1 9 Tf 66.00 248.00 Td (Answer: They are regression metrics. R2 measures explained variation, RMSE measures squared-error impact, and MAE) Tj ET
+BT /F1 9 Tf 66.00 236.00 Td (measures average absolute error.) Tj ET
+BT /F2 9 Tf 54.00 219.00 Td (Q16. Why might MAPE be unreliable here?) Tj ET
+BT /F1 9 Tf 66.00 206.00 Td (Answer: MAPE can become extremely large when actual yield values are close to zero.) Tj ET
+BT /F2 9 Tf 54.00 189.00 Td (Q17. How does the app help farmers or users?) Tj ET
+BT /F1 9 Tf 66.00 176.00 Td (Answer: It converts soil and weather inputs into crop suggestions, yield estimates, explanations, and improvement) Tj ET
+BT /F1 9 Tf 66.00 164.00 Td (actions.) Tj ET
+BT /F2 9 Tf 54.00 147.00 Td (Q18. What are limitations of this system?) Tj ET
+BT /F1 9 Tf 66.00 134.00 Td (Answer: Predictions depend on training data quality, region coverage, current weather, market factors, and real) Tj ET
+BT /F1 9 Tf 66.00 122.00 Td (field conditions.) Tj ET
+BT /F2 9 Tf 54.00 105.00 Td (Q19. How would you improve this project?) Tj ET
+BT /F1 9 Tf 66.00 92.00 Td (Answer: Add real-time weather, larger regional datasets, soil test integration, validation with field data, and) Tj ET
+BT /F1 9 Tf 66.00 80.00 Td (model monitoring.) Tj ET
+54.00 44.00 m 558.00 44.00 l S
+BT /F1 8 Tf 510.00 28.00 Td (Page 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Length 1877 >>
+stream
+BT /F2 10 Tf 54.00 812.00 Td (AI Crop Advisor - Workflow Guide) Tj ET
+54.00 800.00 m 558.00 800.00 l S
+BT /F2 9 Tf 54.00 780.00 Td (Q20. How is prediction history useful?) Tj ET
+BT /F1 9 Tf 66.00 767.00 Td (Answer: It helps track previous inputs and outputs for comparison, analytics, and user records.) Tj ET
+BT /F2 15 Tf 54.00 750.00 Td (9. Short Presentation Script) Tj ET
+BT /F1 10 Tf 54.00 725.00 Td (This project is an AI based crop advisory dashboard. The user enters soil nutrients, moisture,) Tj ET
+BT /F1 10 Tf 54.00 712.00 Td (temperature, humidity, soil type, and state. The system engineers additional features and predicts an) Tj ET
+BT /F1 10 Tf 54.00 699.00 Td (agro-zone using KMeans clustering. Then classification models recommend the best crop, while a LightGBM) Tj ET
+BT /F1 10 Tf 54.00 686.00 Td (regression model predicts expected yield. SHAP values explain why the prediction was made, and) Tj ET
+BT /F1 10 Tf 54.00 673.00 Td (counterfactual analysis suggests how changing controllable inputs could improve yield. Finally, the) Tj ET
+BT /F1 10 Tf 54.00 660.00 Td (Streamlit dashboard displays charts, recommendations, reports, and optional prediction history.) Tj ET
+BT /F2 15 Tf 54.00 639.00 Td (10. Viva Tips) Tj ET
+BT /F1 10 Tf 66.00 614.00 Td (- Explain classification and regression clearly with this project's examples.) Tj ET
+BT /F1 10 Tf 66.00 599.00 Td (- Mention that preprocessing and feature order must match training.) Tj ET
+BT /F1 10 Tf 66.00 584.00 Td (- Use SHAP as the answer for explainability and transparency.) Tj ET
+BT /F1 10 Tf 66.00 569.00 Td (- Use counterfactual analysis as the answer for what-if improvement suggestions.) Tj ET
+BT /F1 10 Tf 66.00 554.00 Td (- Be honest that model output is decision support, not a guaranteed agricultural result.) Tj ET
+54.00 44.00 m 558.00 44.00 l S
+BT /F1 8 Tf 510.00 28.00 Td (Page 4) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+10 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 6 0 R >>
+endobj
+11 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+12 0 obj
+<< /Type /Pages /Kids [8 0 R 9 0 R 10 0 R 11 0 R] /Count 4 >>
+endobj
+13 0 obj
+<< /Type /Catalog /Pages 12 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000232 00000 n 
+0000004638 00000 n 
+0000010420 00000 n 
+0000015351 00000 n 
+0000017280 00000 n 
+0000017427 00000 n 
+0000017574 00000 n 
+0000017722 00000 n 
+0000017870 00000 n 
+0000017948 00000 n 
+trailer
+<< /Size 14 /Root 13 0 R >>
+startxref
+17999
+%%EOF

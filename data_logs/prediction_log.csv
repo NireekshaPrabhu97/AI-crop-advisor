@@ -1,0 +1,14 @@
+timestamp,Nitrogen,Phosphorus,Potassium,Moisture,Temperature,Humidity,Soil_Fertility_Index,SoilType,State,Agro_Zone,Predicted_Crop,Predicted_Yield,Top_Recommendation
+2025-11-12 21:03:29,40.0,20.0,25.0,0.25,28.0,60.0,0.5,Black,Andhra Pradesh,Dry Zone,rice,4.203509736919952,Increase **Soil_Fertility_Index** from 0.500 → 0.550 (SHAP impact 0.770).
+2025-11-12 21:04:27,40.0,20.0,25.0,0.25,28.0,60.0,0.5,Black,Andhra Pradesh,Dry Zone,rice,4.203509736919952,Increase **Soil_Fertility_Index** from 0.500 → 0.550 (SHAP impact 0.770).
+2025-11-12T21:26:06.474195,40.0,20.0,25.0,0.25,28.0,60.0,0.5,Black,Andhra Pradesh,Dry Zone,rice,4.203509736919952,Increase **Soil_Fertility_Index** from 0.500 → 0.550 (SHAP impact 0.770).
+2025-11-12T21:26:52.440439,40.0,20.0,25.0,0.25,28.0,60.0,0.5,Black,Andhra Pradesh,Dry Zone,rice,4.203509736919952,Increase **Soil_Fertility_Index** from 0.500 → 0.550 (SHAP impact 0.770).
+2025-11-12T21:27:07.522833,40.0,20.0,25.0,0.25,28.0,60.0,0.5,Black,Andhra Pradesh,Dry Zone,rice,4.203509736919952,Increase **Soil_Fertility_Index** from 0.500 → 0.550 (SHAP impact 0.770).
+2025-11-12T21:28:08.214899,40.0,20.0,25.0,0.25,28.0,60.0,0.5,Black,Andhra Pradesh,Dry Zone,rice,4.203509736919952,Increase **Soil_Fertility_Index** from 0.500 → 0.550 (SHAP impact 0.770).
+2025-11-14T21:19:49.600918,40.0,20.0,25.0,0.25,28.0,60.0,0.5,Black,Andhra Pradesh,Semi-Arid Zone,tobacco,66.48727355419175,Increase Soil_Fertility_Index from 0.500 → 0.550 (SHAP impact 0.698).
+2025-11-14T21:20:30.157710,40.0,20.0,25.0,0.25,28.0,60.0,0.5,Black,Andhra Pradesh,Semi-Arid Zone,tobacco,66.48727355419175,Increase Soil_Fertility_Index from 0.500 → 0.550 (SHAP impact 0.698).
+2025-11-17T12:06:00.188753,40.0,20.0,25.0,0.25,28.0,60.0,0.5,Black,Andhra Pradesh,Semi-Arid Zone,tobacco,34.114663667003974,Increase Soil_Fertility_Index from 0.500 → 0.550 (SHAP impact 0.655).
+2025-11-17T12:07:56.631691,39.99,19.99,24.99,0.24,27.99,59.99,0.49,Red,Karnataka,Semi-Arid Zone,tobacco,26.086030921042163,Increase Soil_Fertility_Index from 0.490 → 0.539 (SHAP impact 0.547).
+2025-11-17T12:09:52.678099,40.0,20.01,25.0,0.25,28.0,60.0,0.5,Black,Andhra Pradesh,Semi-Arid Zone,tobacco,34.114663667003974,Increase Soil_Fertility_Index from 0.500 → 0.550 (SHAP impact 0.655).
+2025-11-17T12:51:18.572340,40.0,20.0,25.0,0.25,28.0,60.0,0.5,Black,Andhra Pradesh,Semi-Arid Zone,tobacco,34.114663667003974,Increase Soil_Fertility_Index from 0.500 → 0.550 (SHAP impact 0.655).
+2025-11-17T13:00:01.946659,40.0,20.0,25.0,0.25,28.0,60.0,0.5,Black,Andhra Pradesh,Semi-Arid Zone,tobacco,34.114663667003974,Increase Soil_Fertility_Index from 0.500 → 0.550 (SHAP impact 0.655).
